@@ -1,0 +1,25 @@
+{
+  "name": "bu5-mcp-bigquery",
+  "version": "1.0.10",
+  "description": "MCP server for BigQuery database operations - BU1",
+  "bin": {
+    "bu1-mcp-bigquery": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google-cloud/bigquery": "^7.8.0",
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "zod": "^4.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.2"
+  }
+}
